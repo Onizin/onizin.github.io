@@ -564,9 +564,20 @@ document.addEventListener('DOMContentLoaded', function() {
     if (heroSection) {
         new ParticleSystem(heroSection, {
             count: 30,
-            speed: 0.5,
+            speed: 0.6,
             size: 2,
             color: '#00d4ff'
+        });
+    }
+    
+    // Initialize particle system for skills section
+    const skillsSection = document.querySelector('.skills');
+    if (skillsSection) {
+        new ParticleSystem(skillsSection, {
+            count: 25,
+            speed: 0.6,
+            size: 1.5,
+            color: '#7b68ee'
         });
     }
     
